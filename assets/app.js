@@ -1,6 +1,6 @@
 /* Pravasolsavam 2027 · festival page.  Everything you may want to change is in CONFIG, CATS, EVENTS and TL. */
 var CONFIG={
- SHEET_URL:"",                     /* paste the Google Apps Script Web App URL here (see README) */
+ SHEET_URL:"https://script.google.com/macros/s/AKfycby1Ib5hn8pMXLZ0HnKXoZBmYNZE8doRZUR-6qzTtka4A9-1UHWFB2M3tOgJ0boBQEUD/exec",                     /* paste the Google Apps Script Web App URL here (see README) */
  SITE_URL:"https://pravasolsavam-2027-registration.vercel.app",
  WHATSAPP:"97336617916",           /* fallback number: Akbar Shah */
  OPEN:Date.UTC(2027,0,8,13,0,0),   /* 8 Jan 2027, 4:00 PM Bahrain */
@@ -203,12 +203,14 @@ fm.onsubmit=function(ev){ev.preventDefault();
  var lim=setTimeout(function(){if(!done){done=true;finish(p,{ok:false})}},CONFIG.TIMEOUT+800);
  fetch(CONFIG.SHEET_URL,{method:"POST",body:JSON.stringify(p),signal:ac?ac.signal:undefined}).then(function(r){return r.json()}).then(function(j){clearTimeout(t);clearTimeout(lim);if(done)return;done=true;finish(p,j&&j.ok?{ok:true,id:j.id}:{ok:false})}).catch(function(){clearTimeout(t);clearTimeout(lim);if(done)return;done=true;finish(p,{ok:false})})};
 function localId(){return"PRV-"+Date.now().toString(36).slice(-5).toUpperCase()}
-function finish(p,r){saved={p:p,ok:!!r.ok,id:r.ok?r.id:localId()};$("formwrap").style.display="none";var ps=$("pass");ps.classList.add("on");
- $("ph").textContent=r.ok?"You are in! 🎉":"Almost there";
- $("pp").textContent=r.ok?"Registration ID "+saved.id+". Your district committee will confirm your slot and send timings. Save your pass below.":"";
- var pe=$("pend");pe.hidden=!!r.ok;if(!r.ok){pe.innerHTML="<b>One more tap.</b> We could not save your entry online just now. Send it on WhatsApp and the organisers will add it to the list.<div style='margin-top:10px'><button class='btn wa' id='wasend' type='button'>Send my registration on WhatsApp</button></div>";$("wasend").onclick=function(){openWa(waText(p,saved.id))}}
+function finish(p,r){var b=$("sub");
+ if(!r.ok){b.disabled=false;b.textContent="🎉 Join the festival";$("e3").textContent="We could not save your registration just now. Please check your internet connection and tap the button again. If it keeps failing, contact Akbar Shah on +973 3661 7916.";return}
+ saved={p:p,ok:true,id:r.id};$("formwrap").style.display="none";var ps=$("pass");ps.classList.add("on");
+ $("ph").textContent="You are in! 🎉";
+ $("pp").textContent="Registration ID "+saved.id+". Your district committee will confirm your slot and send timings. Save your pass below.";
+ $("pend").hidden=true;
  drawPass();window.scrollTo({top:$("card").getBoundingClientRect().top+scrollY-70,behavior:RM?"auto":"smooth"});
- if(r.ok){fw.show(8);whoosh();setTimeout(chime,300)}}
+ fw.show(8);whoosh();setTimeout(chime,300)}
 $("another").onclick=function(){saved=null;sel={};teams={};fm.reset();$("gbox").hidden=true;$("gok").hidden=true;$("sub").disabled=false;$("sub").textContent="🎉 Join the festival";sync();$("pass").classList.remove("on");$("formwrap").style.display="";go(1)};
 
 /* ---------- festival pass ---------- */
