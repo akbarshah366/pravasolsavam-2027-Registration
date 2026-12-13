@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>പ്രവാസോത്സവം 2027 · Pravasolsavam – Register for the Festival</title>
+<meta name="description" content="Pravasolsavam 2027: Kerala's inter-district arts festival in Bahrain by Pravasi Welfare Bahrain. 22 competitions, 14 districts, one Ever-Rolling Trophy. Register now.">
+<meta name="claude:search" content="Public festival page and registration for Pravasolsavam 2027, the inter-district Kerala arts festival in Bahrain (Pravasi Welfare Bahrain 15th anniversary). Night-festival design with entry gate, fireworks, all 22 competitions with dates and venues, the Ever-Rolling Trophy, rules and fees, and a 3-step registration form that saves to a Google Sheet and issues a festival pass.">
+<meta property="og:title" content="പ്രവാസോത്സവം 2027 · Register for the Festival">
+<meta property="og:description" content="14 districts. 22 competitions. One Ever-Rolling Trophy. 8 Jan to 26 Mar 2027, Bahrain. Register now.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pravasolsavam-festival.vercel.app/">
+<meta property="og:image" content="https://pravasolsavam-festival.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://pravasolsavam-festival.vercel.app/assets/og.jpg">
+<meta name="theme-color" content="#070616">
+<link rel="icon" href="assets/images/favicon.png">
+<link rel="apple-touch-icon" href="assets/images/favicon.png">
+<link rel="stylesheet" href="assets/style.css?v=1">
+</head>
+<body class="lock">
+<div class="sky"></div><div class="stars" id="stars" aria-hidden="true"><i></i><i></i></div>
+<canvas id="fw" aria-hidden="true"></canvas>
+
+<!-- ENTRY GATE -->
+<div id="gate" role="dialog" aria-label="Festival entrance">
+ <div class="g-sky"></div>
+ <div class="flood"></div>
+ <div class="door l"><div class="studs"></div></div><div class="door r"><div class="studs"></div></div>
+ <div class="valance"></div>
+ <div class="g-ui">
+  <img class="lg" src="assets/images/logo.png" alt="Pravasi Welfare Bahrain logo">
+  <h1>പ്രവാസോത്സവം</h1>
+  <div class="s1">Pravasolsavam 2027</div>
+  <div class="s2">Kerala's inter-district arts festival · Bahrain</div>
+  <button class="btn b1 pulse" id="enter" type="button">Enter the festival 🎪</button>
+  <div class="hint">🔊 Turn your sound on</div>
+ </div>
+</div>
+<div id="reel" aria-label="Festival introduction"><video id="vid" playsinline webkit-playsinline preload="none" src="assets/media/intro2.mp4"></video><button id="skip" type="button">Skip ▸</button></div>
+<audio id="bgm" loop preload="none" src="assets/media/festival-music.mp3"></audio>
+<audio id="logoamb" preload="none" src="assets/media/logo-music.mp3"></audio>
+
+<!-- BAR -->
+<div class="bar" id="bar">
+ <img src="assets/images/logo.png" alt="">
+ <div class="t">പ്രവാസോത്സവം<small>2027 · Pravasi Welfare Bahrain</small></div>
+ <button class="snd" id="snd" type="button" aria-label="Mute or unmute music" aria-pressed="false">🔊</button>
+ <a class="btn b1" href="#register">Register</a>
+</div>
+
+<main>
+<!-- HERO -->
+<header class="hero" id="top">
+ <div class="moon2"></div>
+ <div class="pook" aria-hidden="true"><svg id="pook" viewBox="-260 -260 520 520"></svg></div>
+ <svg class="lights" id="lights" viewBox="0 0 1200 140" preserveAspectRatio="xMidYMin slice" aria-hidden="true"></svg>
+ <svg class="palms" id="palms" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+ <div class="spot sl"></div><div class="spot sr"></div>
+ <img class="fig k" src="assets/art/kathakali.png" alt="">
+ <img class="fig b" src="assets/art/bharatanatyam.png" alt="">
+ <div class="kuda" id="kuda" aria-hidden="true"></div>
+ <div class="stage"></div>
+ <img class="chenda l" src="assets/art/chenda.png" alt="">
+ <img class="chenda r" src="assets/art/chenda.png" alt="">
+ <div class="lant" id="lant" aria-hidden="true"></div>
+ <div class="h-in">
+  <img class="lg" src="assets/images/logo.png" alt="Pravasi Welfare Bahrain">
+  <div class="eyebrow">Pravasi Welfare Bahrain · 15th Anniversary</div>
+  <h1 class="title">പ്രവാസോത്സവം</h1>
+  <div class="sub">Pravasolsavam 2027</div>
+  <p class="dt">The inter-district arts festival of Kerala in Bahrain<br><b>8 January – 26 March 2027</b></p>
+  <div class="chips"><span>14 Districts</span><span>22 Competitions</span><span>1 Ever-Rolling Trophy</span></div>
+  <div class="cta"><a class="btn b1 pulse" href="#register">🎟 Register now</a><a class="btn b2" href="#stages">Explore the festival</a></div>
+  <div class="cdl">Festival opens in</div>
+  <div class="cd" aria-label="Countdown to opening day"><div><b id="c1">0</b><span>Days</span></div><div><b id="c2">0</b><span>Hrs</span></div><div><b id="c3">0</b><span>Min</span></div><div><b id="c4">0</b><span>Sec</span></div></div>
+ </div>
+</header>
+<div class="tick" aria-hidden="true"><div class="tr" id="tick"></div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about"><div class="wrap">
+ <div class="abg">
+  <div class="rv">
+   <div class="eyebrow">Welcome to the festival</div>
+   <h2>ഉത്സവത്തിലേക്ക് സ്വാഗതം</h2>
+   <p class="lead" style="margin-top:14px">Fourteen districts of Kerala. One stage in Bahrain. Pravasolsavam 2027 brings the arts of Kerala to the Gulf: songs and speeches, stories and poems, classical dance, mimicry, drama, oppana and margamkali, all competing for the pride of your home district.</p>
+   <p class="lead" style="margin-top:12px">It is organised by <b>Pravasi Welfare Bahrain</b> for its 15th anniversary, and it is open to every Keralite in Bahrain, whichever organisation you belong to. You compete for your district. Your district lifts the trophy.</p>
+  </div>
+  <div class="stats rv" style="--d:.15s"><div><b data-n="14">0</b><span>Districts</span></div><div><b data-n="22">0</b><span>Competitions</span></div><div><b data-n="6">0</b><span>Categories</span></div><div><b data-n="15">0</b><span>Years of service</span></div></div>
+ </div>
+</div></section>
+<div class="kas"></div>
+
+<!-- STAGES -->
+<section id="stages"><div class="wrap">
+ <div class="head rv"><div class="eyebrow">Choose your stage</div><h2>The Stages</h2><div class="mh2">ഉത്സവ വേദികൾ</div><p class="lead">Six stalls, twenty-two competitions. Tap a stall to see its events, then press Register on the ones you want.</p></div>
+ <div class="stalls" id="stalls"></div>
+ <div class="fin rv"><div class="d">26 Mar</div><p><b>Grand Finale · ഗ്രാൻഡ് ഫിനാലെ</b><br>Indian Club, Bahrain · 6 to 9 PM. Winners perform, prizes are given and the Ever-Rolling Trophy finds its district.</p></div>
+ <p class="note" style="color:#d9c18c;margin-top:14px">Exact timings are released 3 days before each festival weekend. Age bands, team sizes and dates follow the committee's plan and are confirmed at the district meeting on 21 December.</p>
+</div></section>
+
+<!-- ROUTE -->
+<section class="route" id="route"><div class="wrap">
+ <div class="head rv" style="text-align:center"><div class="eyebrow">Mark your calendar</div><h2>The Festival Route</h2><div class="mh2">ഉത്സവ ദിനങ്ങൾ</div></div>
+ <div class="rt" id="rt"><div class="fill"></div></div>
+</div></section>
+
+<!-- TROPHY -->
+<section class="troph" id="trophy"><div class="beam" aria-hidden="true"></div><div class="wrap">
+ <div class="head rv" style="text-align:center"><div class="eyebrow">The prize every district wants</div><h2>The Ever-Rolling Trophy</h2><div class="mh2">ഏവർ റോളിങ് ട്രോഫി</div></div>
+ <div class="tg">
+  <div style="position:relative" class="rv"><svg class="tsvg" viewBox="0 0 300 380" role="img" aria-label="Golden trophy">
+<defs><linearGradient id="t_g" x1="0" x2="1"><stop offset="0" stop-color="#8a5a10"/><stop offset=".3" stop-color="#f6d77a"/><stop offset=".55" stop-color="#c8962e"/><stop offset="1" stop-color="#6e450a"/></linearGradient>
+<linearGradient id="t_g2" x1="0" x2="1"><stop offset="0" stop-color="#2a1a05"/><stop offset=".5" stop-color="#5a3a0c"/><stop offset="1" stop-color="#2a1a05"/></linearGradient>
+<linearGradient id="t_sh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" from="-1.2 0" to="1.2 0" dur="3.2s" repeatCount="indefinite"/></linearGradient>
+<clipPath id="t_cup"><path d="M70 40h160c0 90-20 150-80 170-60-20-80-80-80-170z"/></clipPath></defs>
+<path d="M70 70C20 70 20 150 78 168" fill="none" stroke="url(#t_g)" stroke-width="16" stroke-linecap="round"/>
+<path d="M230 70c50 0 50 80-8 98" fill="none" stroke="url(#t_g)" stroke-width="16" stroke-linecap="round"/>
+<path d="M70 40h160c0 90-20 150-80 170-60-20-80-80-80-170z" fill="url(#t_g)"/>
+<rect x="-300" y="30" width="600" height="200" fill="url(#t_sh)" clip-path="url(#t_cup)" style="mix-blend-mode:overlay"/>
+<ellipse cx="150" cy="40" rx="80" ry="12" fill="#f6d77a"/><ellipse cx="150" cy="40" rx="68" ry="8" fill="#7a4e0c"/>
+<path d="M150 80l10 24 26 3-19 17 6 26-23-13-23 13 6-26-19-17 26-3z" fill="#fff2c4"/>
+<rect x="136" y="208" width="28" height="56" fill="url(#t_g)"/><rect x="118" y="256" width="64" height="16" rx="5" fill="url(#t_g)"/>
+<rect x="92" y="270" width="116" height="34" rx="6" fill="url(#t_g2)"/><rect x="72" y="302" width="156" height="42" rx="8" fill="url(#t_g)"/>
+<text x="150" y="328" text-anchor="middle" font-family="Playfair,serif" font-weight="900" font-size="15" fill="#3a2406">PRAVASOLSAVAM</text>
+<text x="150" y="289" text-anchor="middle" font-family="Playfair,serif" font-weight="700" font-size="12" fill="#f6d77a">CHAMPION DISTRICT</text>
+<ellipse cx="150" cy="362" rx="100" ry="10" fill="#000" opacity=".25"/></svg><i class="spark" style="left:12%;top:18%"></i><i class="spark" style="left:84%;top:30%;animation-delay:-1s"></i><i class="spark" style="left:70%;top:6%;animation-delay:-1.7s"></i><i class="spark" style="left:20%;top:62%;animation-delay:-.6s"></i></div>
+  <div class="tcard rv" style="--d:.15s">
+   <h3>Overall Champion District</h3>
+   <p>Points are counted at <b>district level</b>, whichever organisation a participant belongs to. The district with the highest total across all 22 competitions lifts the Ever-Rolling Trophy at the Grand Finale on 26 March 2027. It is not kept forever: it rolls on to the next champion, and every winning district's name goes into history.</p>
+   <div class="steps3"><div><b>1</b>Register under your district</div><div><b>2</b>Every point counts for the district</div><div><b>3</b>The champion district lifts the trophy</div></div>
+  </div>
+ </div>
+ <div class="rules">
+  <div class="rule rv"><h3>Who can take part</h3><ul><li>Age 15 and above for all events except writing.</li><li>Writing: English for 15–18 years, Malayalam for 19 and above.</li><li>Entry is <b>only through a district</b>. You represent the Kerala district you belong to.</li><li>Members of any organisation can take part, under their district.</li><li>Trophies go to <b>districts only</b>.</li></ul></div>
+  <div class="rule rv" style="--d:.1s"><h3>Registration fee</h3><div class="fee"><div><b>BD 3</b><span>per team, group events</span></div><div><b>BD 1</b><span>per person, per individual event</span></div></div><ul style="margin-top:12px"><li>Pay nothing now. The payment method will be announced by your district.</li><li>Every participant gets a certificate.</li></ul></div>
+  <div class="rule rv" style="--d:.2s"><h3>Prizes</h3><ul><li>🥇 First and 🥈 second prize in every competition.</li><li>Group events: district trophy and mementos for team members.</li><li>Overall champion district: the Ever-Rolling Trophy.</li></ul></div>
+ </div>
+</div></section>
+
+<!-- PARADE -->
+<div class="parade"><h2 class="rv">Join the procession</h2><div class="pt" id="pt"></div><div class="gr"></div></div>
+
+<!-- REGISTER -->
+<section class="reg" id="register"><div class="wrap">
+ <div class="head rv" style="text-align:center"><div class="eyebrow">Take your place</div><h2>Register for the Festival</h2><div class="mh2">ഉത്സവത്തിൽ പങ്കുചേരൂ</div><p class="lead" style="margin:12px auto 0">Three quick steps. You will get a festival pass to save and share.</p></div>
+ <div class="rg2">
+  <div class="card rv" id="card">
+   <div id="formwrap">
+   <div class="lamps"><div class="st on" data-s="1"><i>1</i><span>About you</span></div><div class="bar2"></div><div class="st" data-s="2"><i>2</i><span>Your events</span></div><div class="bar2"></div><div class="st" data-s="3"><i>3</i><span>Confirm</span></div></div>
+   <form class="fm" id="fm" novalidate autocomplete="on">
+    <input class="hp" type="text" name="website" id="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <div class="stp on" data-s="1">
+     <h3>About you</h3><p class="hint">Same details as the festival registration form. Your CPR is used only to verify your entry and is never shown publicly.</p>
+     <div class="fr">
+      <div class="full" data-f="name"><label class="f">Full name (as in CPR) <em>*</em><input type="text" id="r_name" autocomplete="name" placeholder="Name exactly as on your CPR"></label><div class="er"></div></div>
+      <div data-f="cpr"><label class="f">CPR number <em>*</em><input type="text" id="r_cpr" inputmode="numeric" maxlength="9" autocomplete="off" placeholder="9 digits"></label><div class="er"></div></div>
+      <div data-f="dob"><label class="f">Date of birth <em>*</em><input type="date" id="r_dob" min="1930-01-01" max="2011-12-25" autocomplete="bday"></label><div class="er"></div></div>
+      <div data-f="phone"><label class="f">Mobile number <em>*</em><input type="tel" id="r_phone" autocomplete="tel" inputmode="tel" placeholder="+973 3xxx xxxx"></label><div class="er"></div></div>
+      <div data-f="district"><label class="f">District association <em>*</em><select id="r_dist"><option value="">Select your district</option></select></label><div class="er"></div></div>
+      <div class="full"><label class="f">Organisation / association <small style="font-weight:400;color:var(--mute)">(optional)</small><input type="text" id="r_org" placeholder="If you take part through an organisation"></label></div>
+      <div class="full" data-f="a15"><label class="cb" style="margin-top:0"><input type="checkbox" id="r_15"><span>I confirm I am 15 years or older as of 25 December 2026.</span></label><div class="er"></div></div>
+      <div class="full" data-f="gphone" id="gbox" hidden><label class="f">Parent / guardian mobile <em>*</em><input type="tel" id="r_g" inputmode="tel" placeholder="Required for participants under 18"></label><div class="er"></div></div>
+     </div>
+     <div class="nav"><span></span><button class="btn b1" type="button" id="n1">Next: choose events →</button></div>
+    </div>
+    <div class="stp" data-s="2">
+     <h3>Your events</h3><p class="hint" id="s2h">Pick one or more. Events you are not eligible for are greyed out.</p>
+     <div id="evpick"></div>
+     <div class="er" id="e2" style="color:#c8102e;font-size:14px;margin-top:8px"></div>
+     <div class="nav"><button class="btn bk" type="button" data-b="1">← Back</button><button class="btn b1" type="button" id="n2">Next: confirm →</button></div>
+    </div>
+    <div class="stp" data-s="3">
+     <h3>Check and confirm</h3><p class="hint">One last look before you join the festival.</p>
+     <div class="sum" id="sum"></div>
+     <div class="tot"><span>Fee to pay later</span><b id="tot">BD 0</b></div>
+     <label class="cb"><input type="checkbox" id="r_ok"><span>I confirm these details are correct and I will represent my district. I understand my district committee confirms entries and the fee is paid later as announced.</span></label>
+     <label class="cb" id="gok" hidden><input type="checkbox" id="r_gok"><span>My parent or guardian knows about and agrees to my entry.</span></label>
+     <div class="er" id="e3" style="color:#c8102e;font-size:14px;margin-top:8px"></div>
+     <div class="nav"><button class="btn bk" type="button" data-b="2">← Back</button><button class="btn b1" type="submit" id="sub">🎉 Join the festival</button></div>
+    </div>
+   </form>
+   </div>
+   <div class="pass" id="pass">
+    <h3 id="ph">You are in! 🎉</h3>
+    <p id="pp" style="color:var(--mute);margin-top:4px"></p>
+    <div class="pend" id="pend" hidden></div>
+    <canvas id="pcv" width="1080" height="1500" aria-label="Your festival pass"></canvas>
+    <div class="row"><button class="btn b1" id="dl" type="button">⬇ Save my pass</button><button class="btn wa" id="shr" type="button">Share on WhatsApp</button></div>
+    <div class="row"><button class="btn bk" id="another" type="button">Register another person</button></div>
+   </div>
+  </div>
+  <aside class="side rv" style="--d:.15s">
+   <div class="b"><h3>Good to know</h3><ul><li>Entry is through your <b>district</b>; any organisation can take part under it.</li><li>Fee: BD 1 per person per individual event, BD 3 per group team. Paid later.</li><li>Your district committee will confirm your slot and share timings.</li><li>Group events: the team leader registers the whole team.</li></ul><div class="live" id="live"><i></i><span id="livet"></span></div></div>
+   <div class="b"><h3>Need help?</h3><ul><li><a href="tel:+97336710698">Badarudheen · +973 3671 0698</a></li><li><a href="tel:+97336617916">Akbar Shah · +973 3661 7916</a></li></ul></div>
+  </aside>
+ </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+ <img class="lg" src="assets/images/logo.png" alt="">
+ <h3>പ്രവാസോത്സവം 2027</h3>
+ <p>Pravasi Welfare Bahrain · 15th Anniversary · Kingdom of Bahrain</p>
+ <div class="ct"><a href="tel:+97336710698">Badarudheen<small>+973 3671 0698</small></a><a href="tel:+97336617916">Akbar Shah<small>+973 3661 7916</small></a></div>
+ <button class="btn b1" id="share" type="button">📲 Share the festival on WhatsApp</button>
+</div></footer>
+<script src="assets/app.js?v=1"></script>
+</body></html>
