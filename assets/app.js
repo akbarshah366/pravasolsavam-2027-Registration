@@ -1,7 +1,7 @@
 /* Pravasolsavam 2027 · festival page.  Everything you may want to change is in CONFIG, CATS, EVENTS and TL. */
 var CONFIG={
  SHEET_URL:"",                     /* paste the Google Apps Script Web App URL here (see README) */
- SITE_URL:"https://pravasolsavam-festival.vercel.app",
+ SITE_URL:"https://pravasolsavam-2027-registration.vercel.app",
  WHATSAPP:"97336617916",           /* fallback number: Akbar Shah */
  OPEN:Date.UTC(2027,0,8,13,0,0),   /* 8 Jan 2027, 4:00 PM Bahrain */
  LIVE_MIN:25,                      /* show the live count only above this number */
