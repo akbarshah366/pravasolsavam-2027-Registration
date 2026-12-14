@@ -333,3 +333,17 @@ section{padding:58px 0}
 .rv{opacity:1;transform:none}
 .rn .flame{opacity:1;transform:none}
 }
+
+.regs{background:linear-gradient(#130a2a,#070616);padding:70px 0}
+.rg{max-width:820px;margin:28px auto 0}
+.rgx{background:var(--cream);color:var(--ink);border-radius:16px;margin:12px 0;box-shadow:0 10px 26px rgba(0,0,0,.4);border-left:6px solid var(--gold);overflow:hidden}
+.rgx summary{cursor:pointer;list-style:none;padding:16px 20px;display:flex;justify-content:space-between;gap:12px;align-items:baseline;font-family:Playfair,serif;font-weight:700;font-size:19px;color:#3b0d1c}
+.rgx summary::-webkit-details-marker{display:none}
+.rgx summary em{font-style:normal;font-family:Manjari,SerifML,serif;font-size:17px;color:#7a1fa2}
+.rgx summary::after{content:"+";color:#b9812a;font-size:24px;margin-left:8px}
+.rgx[open] summary::after{content:"–"}
+.rgx ol{margin:0;padding:0 20px 14px 40px}
+.rgx li{margin:10px 0;font-size:15.5px;line-height:1.5}
+.rgx li span{display:block}
+.mlt{font-family:SansML,Manjari,sans-serif;font-size:14.5px;color:#5a3a2a;margin-top:2px}
+.regs .lead .mlt{color:var(--gold2)}

@@ -6,35 +6,36 @@ var CONFIG={
  OPEN:Date.UTC(2027,0,8,13,0,0),   /* 8 Jan 2027, 4:00 PM Bahrain */
  LIVE_MIN:25,                      /* show the live count only above this number */
  TIMEOUT:8000,
- DEADLINES:{ind:"2027-01-03",wri:"2027-01-03",sing:"2027-01-17",dance:"2027-01-17",speech:"2027-01-17",grp:"2027-03-14"}
+ DEADLINES:{ind:"2027-01-03",wri:"2027-01-03",sing:"2027-01-17",dance:"2027-03-14",speech:"2027-01-17",grp:"2027-03-14"}
 };
 var CATS=[
  {k:"ind",en:"Individual Stage",ml:"വ്യക്തിഗത ഇനങ്ങൾ",date:"Fri 8 Jan",venue:"Pravasi Center, Zinj",img:"comedy.jpg",c:"#c8102e"},
  {k:"wri",en:"Writing",ml:"രചനാ മത്സരങ്ങൾ",date:"Sat 9 Jan",venue:"Disha Center, Riffa",img:"writing.jpg",c:"#1f7a55"},
  {k:"sing",en:"Singing",ml:"ഗാനാലാപനം",date:"Fri 22 Jan",venue:"Pravasi Center, Zinj",img:"singing.jpg",c:"#7a1fa2"},
- {k:"dance",en:"Classical Dance",ml:"ശാസ്ത്രീയ നൃത്തം",date:"Sat 23 Jan",venue:"Pravasi Center, Zinj",art:"bharatanatyam.png",c:"#ff7a00"},
  {k:"speech",en:"Speech",ml:"പ്രസംഗം",date:"Sat 23 Jan",venue:"Pravasi Center, Zinj",img:"speech.jpg",c:"#c8102e"},
+ {k:"dance",en:"Classical Dance",ml:"ശാസ്ത്രീയ നൃത്തം",date:"Fri 19 Mar",venue:"BMC Media City",art:"bharatanatyam.png",c:"#ff7a00"},
  {k:"grp",en:"Group Stage",ml:"സംഘ ഇനങ്ങൾ",date:"Fri 19 Mar",venue:"BMC Media City",img:"oppana.jpg",c:"#1f7a55"}
 ];
 /* n, cat, English, Malayalam, min age, max age, team min, team max */
 var EVENTS=[
- [1,"ind","Mimicry","മിമിക്രി",15,99],[2,"ind","Mono Act","മോണോ ആക്ട്",15,99],[3,"ind","Stand-up Comedy","",15,99],
- [4,"wri","Story Writing · Malayalam","കഥാരചന",19,99],[5,"wri","Story Writing · English","",15,18],
- [6,"wri","Poem Writing · Malayalam","കവിതാരചന",19,99],[7,"wri","Poem Writing · English","",15,18],
- [8,"wri","Essay Writing · Malayalam","പ്രബന്ധ രചന",19,99],[9,"wri","Essay Writing · English","",15,18],
- [10,"sing","Mappilappattu","മാപ്പിളപ്പാട്ട്",15,99],[11,"sing","Nadan Pattu","നാടൻ പാട്ട്",15,99],[12,"sing","Lalithaganam","ലളിതഗാനം",15,99],[13,"sing","Kavithalapanam","കവിതാലാപനം",15,99],
- [14,"dance","Kuchipudi","കുച്ചിപ്പുഡി",15,99],[15,"dance","Bharatanatyam","ഭരതനാട്യം",15,99],
- [16,"speech","Speech · Malayalam","പ്രസംഗം",15,99],[17,"speech","Speech · English","",15,99],
- [18,"grp","Oppana","ഒപ്പന",15,99,7,10],[19,"grp","Kolkali","കോൽക്കളി",15,99,8,12],[20,"grp","Thiruvathira","തിരുവാതിര",15,99,8,10],[21,"grp","Margamkali","മാർഗംകളി",15,99,8,10],[22,"grp","Drama","നാടകം",15,99,5,12]
+ [1,"ind","Mimicry","മിമിക്രി",15,99],[2,"ind","Mime","മൈം",15,99],[3,"ind","Mono Act","മോണോ ആക്ട്",15,99],[4,"ind","Stand-up Comedy","",15,99],
+ [5,"wri","Story Writing · Malayalam","കഥാരചന",19,99],[6,"wri","Story Writing · English","",15,18],
+ [7,"wri","Poem Writing · Malayalam","കവിതാരചന",19,99],[8,"wri","Poem Writing · English","",15,18],
+ [9,"wri","Essay Writing · Malayalam","പ്രബന്ധ രചന",19,99],[10,"wri","Essay Writing · English","",15,18],
+ [11,"sing","Mappilappattu","മാപ്പിളപ്പാട്ട്",15,99],[12,"sing","Nadan Pattu","നാടൻ പാട്ട്",15,99],[13,"sing","Lalithaganam","ലളിതഗാനം",15,99],[14,"sing","Kavithalapanam","കവിതാലാപനം",15,99],
+ [15,"dance","Kuchipudi","കുച്ചിപ്പുഡി",15,99],[16,"dance","Bharatanatyam","ഭരതനാട്യം",15,99],
+ [17,"speech","Speech · Malayalam","പ്രസംഗം",15,99],[18,"speech","Speech · English","",15,99],
+ [19,"grp","Oppana","ഒപ്പന",15,99,7,10],[20,"grp","Kolkali","കോൽക്കളി",15,99,8,12],[21,"grp","Thiruvathira","തിരുവാതിര",15,99,8,10],[22,"grp","Margamkali","മാർഗംകളി",15,99,8,10],[23,"grp","Duff Muttu","ദഫ് മുട്ട്",15,99,8,12],[24,"grp","Drama","നാടകം",15,99,5,12]
 ].map(function(a){return{n:a[0],k:a[1],en:a[2],ml:a[3],amin:a[4],amax:a[5],tmin:a[6]||0,tmax:a[7]||0,grp:a[1]==="grp"}});
 var TL=[
+ {d:"19 Dec",t:"Press meet and logo launch",p:"The festival is announced to the media.",r:"Sat 19 Dec 2026"},
  {d:"21 Dec",t:"District leaders' meeting",p:"Rules, entries and dates are finalised with every district. Pravasi Center, Zinj · 8 PM.",r:"Mon 21 Dec 2026"},
- {d:"8 Jan",t:"Opening day · Individual stage",p:"Mimicry, Mono Act and Stand-up Comedy. Pravasi Center, Zinj.",r:"Fri 8 Jan 2027"},
+ {d:"8 Jan",t:"Opening day · Individual stage",p:"Mimicry, Mime, Mono Act and Stand-up Comedy. Pravasi Center, Zinj.",r:"Fri 8 Jan 2027"},
  {d:"9 Jan",t:"Writing competitions",p:"Story, poem and essay in Malayalam and English. Disha Center, Riffa. This day is also the reserve day for the individual stage.",r:"Sat 9 Jan"},
  {d:"22 Jan",t:"Singing night",p:"Mappilappattu, Nadan Pattu, Lalithaganam and Kavithalapanam. Pravasi Center, Zinj.",r:"Fri 22 Jan"},
- {d:"23 Jan",t:"Classical dance and speech",p:"Kuchipudi, Bharatanatyam and Speech in Malayalam and English. Pravasi Center, Zinj.",r:"Sat 23 Jan"},
+ {d:"23 Jan",t:"Speech",p:"Speech in Malayalam and English. Pravasi Center, Zinj.",r:"Sat 23 Jan"},
  {d:"5 Feb – 10 Mar",t:"Ramadan break",p:"The festival rests. Rehearse, prepare and bring your best.",r:"Festival pause",cls:"rm"},
- {d:"19 Mar",t:"Group stage",p:"Oppana, Kolkali, Thiruvathira, Margamkali and Drama in one day. BMC Media City. Sat 20 Mar is the reserve day.",r:"Fri 19 Mar"},
+ {d:"19 Mar",t:"Group stage and classical dance",p:"Two stages run in parallel at BMC Media City: Oppana, Kolkali, Thiruvathira, Margamkali, Duff Muttu and Drama, and Kuchipudi and Bharatanatyam. Sat 20 Mar is the reserve day.",r:"Fri 19 Mar"},
  {d:"26 Mar",t:"Grand Finale · ഗ്രാൻഡ് ഫിനാലെ",p:"Winners perform and the Ever-Rolling Trophy is presented. Indian Club, Bahrain · 6 to 9 PM.",r:"Fri 26 Mar 2027",cls:"fn"}
 ];
 var DIST=[["Thiruvananthapuram","തിരുവനന്തപുരം"],["Kollam","കൊല്ലം"],["Pathanamthitta","പത്തനംതിട്ട"],["Alappuzha","ആലപ്പുഴ"],["Kottayam","കോട്ടയം"],["Idukki","ഇടുക്കി"],["Ernakulam","എറണാകുളം"],["Thrissur","തൃശ്ശൂർ"],["Palakkad","പാലക്കാട്"],["Malappuram","മലപ്പുറം"],["Kozhikode","കോഴിക്കോട്"],["Wayanad","വയനാട്"],["Kannur","കണ്ണൂർ"],["Kasaragod","കാസർഗോഡ്"]];
@@ -123,6 +124,45 @@ function stalls(){var h="";CATS.forEach(function(c){var ev=EVENTS.filter(functio
  h+='</div></div></div></article>'});$("stalls").innerHTML=h;
  $("stalls").onclick=function(ev){var x=ev.target.closest(".xb");if(x){var s=x.closest(".stall"),o=s.classList.toggle("open");x.setAttribute("aria-expanded",o);return}
   var g=ev.target.closest(".go");if(g&&!g.disabled){var n=+g.dataset.n;if(sel[n]){delete sel[n];sync()}else{sel[n]=true;sync();toast("Added: "+byN(n).en)}}}}
+
+/* Rules and regulations: draft, confirmed at the district meeting. en = English, ml = Malayalam */
+var RULES=[
+ {t:"General",m:"പൊതുവായ നിയമങ്ങൾ",r:[
+  ["Pravasolsavam 2027 is organised by Pravasi Welfare Bahrain. The decisions of the organising committee are final.","പ്രവാസി വെൽഫെയർ ബഹ്റൈൻ സംഘടിപ്പിക്കുന്ന മത്സരമാണ് പ്രവാസോത്സവം 2027. സംഘാടക സമിതിയുടെ തീരുമാനം അന്തിമമായിരിക്കും."],
+  ["Entry is only through districts. Every participant competes for the one Kerala district they belong to.","ജില്ലകൾ വഴി മാത്രമാണ് പ്രവേശനം. ഓരോ മത്സരാർഥിയും തന്റെ സ്വന്തം ജില്ലയ്ക്കുവേണ്ടിയാണ് മത്സരിക്കുന്നത്."],
+  ["Members of any organisation may take part. Points and trophies count at district level only.","ഏത് സംഘടനയിലെ അംഗത്തിനും പങ്കെടുക്കാം. പോയിന്റുകളും ട്രോഫികളും ജില്ലാ തലത്തിൽ മാത്രമാണ് കണക്കാക്കുക."]]},
+ {t:"Who can take part",m:"യോഗ്യത",r:[
+  ["Participants must be 15 years or older on 25 December 2026 and hold a valid Bahrain CPR.","2026 ഡിസംബർ 25-ന് 15 വയസ്സോ അതിൽ കൂടുതലോ പ്രായമുള്ളവരും സാധുവായ ബഹ്റൈൻ സി.പി.ആർ ഉള്ളവരുമായിരിക്കണം മത്സരാർഥികൾ."],
+  ["Writing: English for ages 15 to 18, Malayalam for 19 and above.","രചനാ മത്സരങ്ങൾ: ഇംഗ്ലീഷ് 15 മുതൽ 18 വയസ്സ് വരെ, മലയാളം 19 വയസ്സും അതിനുമുകളിലും."],
+  ["Participants under 18 need the consent of a parent or guardian.","18 വയസ്സിന് താഴെയുള്ളവർക്ക് രക്ഷിതാവിന്റെ സമ്മതം വേണം."]]},
+ {t:"Registration and fees",m:"രജിസ്ട്രേഷനും ഫീസും",r:[
+  ["Register on this page. One registration can include several events, and you receive a Registration ID.","ഈ പേജിൽ രജിസ്റ്റർ ചെയ്യുക. ഒരു രജിസ്ട്രേഷനിൽ ഒന്നിലധികം ഇനങ്ങൾ ചേർക്കാം. നിങ്ങൾക്ക് ഒരു രജിസ്ട്രേഷൻ ഐ.ഡി ലഭിക്കും."],
+  ["Give your name exactly as it is in your CPR. Wrong or duplicate details may lead to cancellation.","പേര് സി.പി.ആറിൽ ഉള്ളതുപോലെ തന്നെ നൽകണം. തെറ്റായതോ ആവർത്തിച്ചതോ ആയ വിവരങ്ങൾ റദ്ദാക്കലിന് ഇടയാക്കാം."],
+  ["@DL@","രജിസ്ട്രേഷൻ അവസാനിക്കുന്ന തീയതികൾ മുകളിൽ നൽകിയിരിക്കുന്നു."],
+  ["Fee: BD 1 per person for each individual event, BD 3 per team for each group event. Pay nothing now. Your district announces how to pay.","ഫീസ്: വ്യക്തിഗത ഇനത്തിന് ഒരാൾക്ക് 1 ദിനാർ, സംഘ ഇനത്തിന് ഒരു ടീമിന് 3 ദിനാർ. ഇപ്പോൾ പണമടയ്ക്കേണ്ടതില്ല. എങ്ങനെ അടയ്ക്കണമെന്ന് നിങ്ങളുടെ ജില്ല അറിയിക്കും."]]},
+ {t:"Group events",m:"സംഘ ഇനങ്ങൾ",r:[
+  ["@TS@","ടീം അംഗങ്ങളുടെ എണ്ണം ഓരോ ഇനത്തിനും മുകളിൽ കാണിച്ച പരിധിക്കുള്ളിൽ ആയിരിക്കണം."],
+  ["Group stage and classical dance run in parallel on two stages at BMC Media City on Friday 19 March. Saturday 20 March is the reserve day.","ഗ്രൂപ്പ് ഇനങ്ങളും ശാസ്ത്രീയ നൃത്തവും മാർച്ച് 19 വെള്ളിയാഴ്ച ബി.എം.സി മീഡിയ സിറ്റിയിൽ രണ്ട് വേദികളിലായി ഒരേ സമയം നടക്കും. മാർച്ച് 20 ശനി റിസർവ് ദിവസമാണ്."]]},
+ {t:"On the day",m:"മത്സര ദിവസം",r:[
+  ["Exact timings are released 3 days before each festival weekend. Be at the venue at least 30 minutes before your slot.","ഓരോ മത്സര വാരാന്ത്യത്തിനും 3 ദിവസം മുമ്പ് സമയക്രമം അറിയിക്കും. നിങ്ങളുടെ സമയത്തിന് 30 മിനിറ്റ് മുമ്പെങ്കിലും വേദിയിൽ എത്തണം."],
+  ["Carry your CPR. It may be checked before you compete.","സി.പി.ആർ കരുതുക. മത്സരത്തിന് മുമ്പ് പരിശോധിച്ചേക്കാം."]]},
+ {t:"Judging and prizes",m:"വിധിനിർണയവും സമ്മാനങ്ങളും",r:[
+  ["The judges' decision is final.","വിധികർത്താക്കളുടെ തീരുമാനം അന്തിമമാണ്."],
+  ["First and second prizes are given in every competition. The district with the most points lifts the Ever-Rolling Trophy at the Grand Finale on 26 March 2027.","എല്ലാ ഇനങ്ങളിലും ഒന്നും രണ്ടും സമ്മാനങ്ങൾ നൽകും. ഏറ്റവും കൂടുതൽ പോയിന്റ് നേടുന്ന ജില്ല 2027 മാർച്ച് 26-ലെ ഗ്രാൻഡ് ഫിനാലെയിൽ ഏവർ റോളിങ് ട്രോഫി ഏറ്റുവാങ്ങും."],
+  ["The points for each position are announced at the district leaders' meeting.","ഓരോ സ്ഥാനത്തിനുമുള്ള പോയിന്റുകൾ ജില്ലാ നേതൃയോഗത്തിൽ അറിയിക്കും."]]},
+ {t:"Conduct and privacy",m:"പെരുമാറ്റവും സ്വകാര്യതയും",r:[
+  ["Keep every performance respectful. Content that is abusive, political, or against Bahrain law or community harmony is not allowed.","എല്ലാ അവതരണങ്ങളും മാന്യമായിരിക്കണം. അധിക്ഷേപകരമോ രാഷ്ട്രീയമോ ബഹ്റൈൻ നിയമത്തിനോ സാമുദായിക സൗഹാർദത്തിനോ എതിരോ ആയ ഉള്ളടക്കം അനുവദിക്കില്ല."],
+  ["Photos and videos are taken at the festival. By registering you agree that the organisers may use them to promote the festival.","ഉത്സവവേദിയിൽ ഫോട്ടോയും വീഡിയോയും എടുക്കും. രജിസ്റ്റർ ചെയ്യുന്നതിലൂടെ ഇവ ഉത്സവപ്രചാരണത്തിന് സംഘാടകർ ഉപയോഗിക്കുന്നതിന് നിങ്ങൾ സമ്മതിക്കുന്നു."],
+  ["Your CPR number is used only to verify your entry. It is kept private and is never shown on your pass or sent on WhatsApp.","നിങ്ങളുടെ സി.പി.ആർ നമ്പർ എൻട്രി പരിശോധിക്കാൻ മാത്രമാണ് ഉപയോഗിക്കുന്നത്. അത് രഹസ്യമായി സൂക്ഷിക്കും. പാസിൽ കാണിക്കുകയോ വാട്സ്ആപ്പിൽ അയയ്ക്കുകയോ ഇല്ല."]]}
+];
+function rules(){
+ var M=["Jan","Feb","Mar"],f=function(d){var p=d.split("-");return +p[2]+" "+M[+p[1]-1]};
+ var dl=CATS.map(function(c){return c.en+" "+f(CONFIG.DEADLINES[c.k])}).join(" · ");
+ var ts=EVENTS.filter(function(e){return e.grp}).map(function(e){return e.en+" "+e.tmin+"–"+e.tmax}).join(", ");
+ var h="";RULES.forEach(function(g,i){h+='<details class="rgx rv"'+(i===0?" open":"")+'><summary><span>'+esc(g.t)+'</span><em>'+g.m+'</em></summary><ol>';
+  g.r.forEach(function(x){var en=x[0]==="@DL@"?"Registration closes on: "+dl+".":x[0]==="@TS@"?"Team sizes: "+ts+".":x[0];h+='<li><span>'+esc(en)+'</span><span class="mlt">'+x[1]+'</span></li>'});
+  h+='</ol></details>'});
+ $("rg").innerHTML=h}
 function route(){var h="";TL.forEach(function(t){h+='<div class="rn'+(t.cls?" "+t.cls:"")+'"><div class="lamp"><div class="flame"></div><div class="bowl"></div></div><div class="rc"><div class="dd">'+t.d+'</div><h3>'+t.t+'</h3><p>'+t.p+'</p><span class="rs">'+t.r+'</span></div></div>'});$("rt").insertAdjacentHTML("beforeend",h)}
 function byN(n){return EVENTS.filter(function(e){return e.n===n})[0]}
 
@@ -240,12 +280,12 @@ $("dl").onclick=function(){$("pcv").toBlob(function(b){var a=document.createElem
 function shareText(){return"I'm taking part in Pravasolsavam 2027 for "+(saved?saved.p.district:"my district")+"! 🎪 Kerala's inter-district arts festival in Bahrain, 8 Jan – 26 Mar 2027. Register here: "+CONFIG.SITE_URL}
 $("shr").onclick=function(){var go=function(){openWa(shareText(),"")};
  if(navigator.canShare&&navigator.share){$("pcv").toBlob(function(b){var f=new File([b],"Pravasolsavam-Pass.png",{type:"image/png"});if(navigator.canShare({files:[f]}))navigator.share({files:[f],text:shareText()}).catch(function(){});else go()},"image/png")}else go()};
-$("share").onclick=function(){openWa("Join Pravasolsavam 2027 🎪 Kerala's inter-district arts festival in Bahrain. 22 competitions, 14 districts, one Ever-Rolling Trophy. Register: "+CONFIG.SITE_URL,"")};
+$("share").onclick=function(){openWa("Join Pravasolsavam 2027 🎪 Kerala's inter-district arts festival in Bahrain. 24 competitions, 14 districts, one Ever-Rolling Trophy. Register: "+CONFIG.SITE_URL,"")};
 /* live count (shown only when it is a healthy number) */
 function live(){if(!CONFIG.SHEET_URL)return;fetch(CONFIG.SHEET_URL+(CONFIG.SHEET_URL.indexOf("?")>-1?"&":"?")+"count=1").then(function(r){return r.json()}).then(function(j){if(j&&j.ok&&j.count>=CONFIG.LIVE_MIN){$("livet").textContent=j.count+" entries registered so far";$("live").classList.add("on")}}).catch(function(){})}
 
 /* ---------- init ---------- */
-stars();lights();palms();pook();kuda();lanterns();ticker();parade();stalls();route();fw.init();cd();setInterval(cd,1000);observers();live();logoOnce();
+stars();lights();palms();pook();kuda();lanterns();ticker();parade();stalls();route();rules();fw.init();cd();setInterval(cd,1000);observers();live();logoOnce();
 addEventListener("load",function(){setTimeout(function(){try{V.preload="auto";V.load()}catch(e){}},1500)});
 document.addEventListener("visibilitychange",function(){if(document.hidden){B.pause()}else if(entered&&opened&&!muted){B.play().catch(function(){})}});
 })();
