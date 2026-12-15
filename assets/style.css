@@ -347,3 +347,27 @@ section{padding:58px 0}
 .rgx li span{display:block}
 .mlt{font-family:SansML,Manjari,sans-serif;font-size:14.5px;color:#5a3a2a;margin-top:2px}
 .regs .lead .mlt{color:var(--gold2)}
+
+/* picture motion */
+.stall .ph{overflow:hidden}
+.stall .ph i{position:absolute;inset:0;display:block;background-size:cover;background-position:center;will-change:transform}
+.stall .ph.art i{background-size:contain;background-repeat:no-repeat;background-color:#7a1630;background-position:center bottom}
+.stall .ph::before{content:"";position:absolute;top:0;bottom:0;left:-60%;width:38%;z-index:2;background:linear-gradient(100deg,transparent,rgba(255,236,170,.55),transparent);transform:skewX(-18deg);pointer-events:none}
+@media (prefers-reduced-motion:no-preference){
+.stall .ph::before{animation:glint 6s ease-in-out infinite}
+.stall:nth-child(2n) .ph::before{animation-delay:1.6s}.stall:nth-child(3n) .ph::before{animation-delay:3.1s}
+.m-ind .ph i{animation:kbA 11s ease-in-out infinite alternate}
+.m-wri .ph i{animation:kbPan 14s ease-in-out infinite alternate}
+.m-sing .ph i{animation:swayZ 5s ease-in-out infinite}
+.m-speech .ph i{animation:pulseZ 4.5s ease-in-out infinite}
+.m-grp .ph i{animation:clapZ 2.4s ease-in-out infinite}
+.m-dance .ph i{animation:danceArt 3.2s ease-in-out infinite;transform-origin:50% 100%}
+.stall:hover .ph i{animation-duration:2.2s}
+}
+@keyframes glint{0%,55%{left:-60%}85%,100%{left:130%}}
+@keyframes kbA{from{transform:scale(1.02) translate(0,0)}to{transform:scale(1.16) translate(-3%,-2%)}}
+@keyframes kbPan{from{transform:scale(1.16) translateX(-4%)}to{transform:scale(1.16) translateX(4%)}}
+@keyframes swayZ{0%,100%{transform:scale(1.12) rotate(-1.6deg)}50%{transform:scale(1.12) rotate(1.6deg) translateY(-2%)}}
+@keyframes pulseZ{0%,100%{transform:scale(1.02)}50%{transform:scale(1.13)}}
+@keyframes clapZ{0%,100%{transform:scale(1.04) translateY(0)}20%{transform:scale(1.1) translateY(-2%)}40%{transform:scale(1.04) translateY(0)}60%{transform:scale(1.1) translateY(-2%)}80%{transform:scale(1.04)}}
+@keyframes danceArt{0%,100%{transform:rotate(-3.5deg) translateY(0) scale(1)}25%{transform:rotate(0deg) translateY(-3%) scale(1.04)}50%{transform:rotate(3.5deg) translateY(0) scale(1)}75%{transform:rotate(0deg) translateY(-3%) scale(1.04)}}

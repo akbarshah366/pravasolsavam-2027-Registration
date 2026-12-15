@@ -6,36 +6,36 @@ var CONFIG={
  OPEN:Date.UTC(2027,0,8,13,0,0),   /* 8 Jan 2027, 4:00 PM Bahrain */
  LIVE_MIN:25,                      /* show the live count only above this number */
  TIMEOUT:8000,
- DEADLINES:{ind:"2027-01-03",wri:"2027-01-03",sing:"2027-01-17",dance:"2027-03-14",speech:"2027-01-17",grp:"2027-03-14"}
+ DEADLINES:{ind:"2027-01-03",wri:"2027-02-05",sing:"2027-01-03",dance:"2027-02-28",speech:"2027-01-03",grp:"2027-02-28"}
 };
 var CATS=[
  {k:"ind",en:"Individual Stage",ml:"വ്യക്തിഗത ഇനങ്ങൾ",date:"Fri 8 Jan",venue:"Pravasi Center, Zinj",img:"comedy.jpg",c:"#c8102e"},
- {k:"wri",en:"Writing",ml:"രചനാ മത്സരങ്ങൾ",date:"Sat 9 Jan",venue:"Disha Center, Riffa",img:"writing.jpg",c:"#1f7a55"},
- {k:"sing",en:"Singing",ml:"ഗാനാലാപനം",date:"Fri 22 Jan",venue:"Pravasi Center, Zinj",img:"singing.jpg",c:"#7a1fa2"},
- {k:"speech",en:"Speech",ml:"പ്രസംഗം",date:"Sat 23 Jan",venue:"Pravasi Center, Zinj",img:"speech.jpg",c:"#c8102e"},
- {k:"dance",en:"Classical Dance",ml:"ശാസ്ത്രീയ നൃത്തം",date:"Fri 19 Mar",venue:"BMC Media City",art:"bharatanatyam.png",c:"#ff7a00"},
+ {k:"wri",en:"Writing",ml:"രചനാ മത്സരങ്ങൾ",date:"Fri 12, 19 & 26 Feb",venue:"Disha Center, Riffa",img:"writing.jpg",c:"#1f7a55"},
+ {k:"sing",en:"Singing",ml:"ഗാനാലാപനം",date:"Fri 15 Jan",venue:"Pravasi Center, Zinj",img:"singing.jpg",c:"#7a1fa2"},
+ {k:"dance",en:"Classical Dance",ml:"ശാസ്ത്രീയ നൃത്തം",date:"Fri 12 Mar",venue:"BMC Media City",art:"bharatanatyam.png",c:"#ff7a00"},
+ {k:"speech",en:"Speech",ml:"പ്രസംഗം",date:"Fri 22 Jan",venue:"Pravasi Center, Zinj",img:"speech.jpg",c:"#c8102e"},
  {k:"grp",en:"Group Stage",ml:"സംഘ ഇനങ്ങൾ",date:"Fri 19 Mar",venue:"BMC Media City",img:"oppana.jpg",c:"#1f7a55"}
 ];
 /* n, cat, English, Malayalam, min age, max age, team min, team max */
 var EVENTS=[
- [1,"ind","Mimicry","മിമിക്രി",15,99],[2,"ind","Mime","മൈം",15,99],[3,"ind","Mono Act","മോണോ ആക്ട്",15,99],[4,"ind","Stand-up Comedy","",15,99],
- [5,"wri","Story Writing · Malayalam","കഥാരചന",19,99],[6,"wri","Story Writing · English","",15,18],
- [7,"wri","Poem Writing · Malayalam","കവിതാരചന",19,99],[8,"wri","Poem Writing · English","",15,18],
- [9,"wri","Essay Writing · Malayalam","പ്രബന്ധ രചന",19,99],[10,"wri","Essay Writing · English","",15,18],
- [11,"sing","Mappilappattu","മാപ്പിളപ്പാട്ട്",15,99],[12,"sing","Nadan Pattu","നാടൻ പാട്ട്",15,99],[13,"sing","Lalithaganam","ലളിതഗാനം",15,99],[14,"sing","Kavithalapanam","കവിതാലാപനം",15,99],
- [15,"dance","Kuchipudi","കുച്ചിപ്പുഡി",15,99],[16,"dance","Bharatanatyam","ഭരതനാട്യം",15,99],
- [17,"speech","Speech · Malayalam","പ്രസംഗം",15,99],[18,"speech","Speech · English","",15,99],
- [19,"grp","Oppana","ഒപ്പന",15,99,7,10],[20,"grp","Kolkali","കോൽക്കളി",15,99,8,12],[21,"grp","Thiruvathira","തിരുവാതിര",15,99,8,10],[22,"grp","Margamkali","മാർഗംകളി",15,99,8,10],[23,"grp","Duff Muttu","ദഫ് മുട്ട്",15,99,8,12],[24,"grp","Drama","നാടകം",15,99,5,12]
+ [1,"ind","Mimicry","മിമിക്രി",15,99],[2,"ind","Mono Act","മോണോ ആക്ട്",15,99],[3,"ind","Stand-up Comedy","",15,99],
+ [4,"wri","Story Writing · Malayalam","കഥാരചന",19,99],[5,"wri","Story Writing · English","",15,18],
+ [6,"wri","Poem Writing · Malayalam","കവിതാരചന",19,99],[7,"wri","Poem Writing · English","",15,18],
+ [8,"wri","Essay Writing · Malayalam","പ്രബന്ധ രചന",19,99],[9,"wri","Essay Writing · English","",15,18],
+ [10,"sing","Mappilappattu","മാപ്പിളപ്പാട്ട്",15,99],[11,"sing","Nadan Pattu","നാടൻ പാട്ട്",15,99],[12,"sing","Lalithaganam","ലളിതഗാനം",15,99],[13,"sing","Kavithalapanam","കവിതാലാപനം",15,99],
+ [14,"dance","Kuchipudi","കുച്ചിപ്പുഡി",15,99],[15,"dance","Bharatanatyam","ഭരതനാട്യം",15,99],
+ [16,"speech","Speech · Malayalam","പ്രസംഗം",15,99],[17,"speech","Speech · English","",15,99],
+ [18,"grp","Oppana","ഒപ്പന",15,99,7,10],[19,"grp","Kolkali","കോൽക്കളി",15,99,8,12],[20,"grp","Thiruvathira","തിരുവാതിര",15,99,8,10],[21,"grp","Margamkali","മാർഗംകളി",15,99,8,10],[22,"grp","Duff Muttu","ദഫ് മുട്ട്",15,99,8,12],[23,"grp","Drama","നാടകം",15,99,5,12],[24,"grp","Mime","മൈം",15,99,4,8]
 ].map(function(a){return{n:a[0],k:a[1],en:a[2],ml:a[3],amin:a[4],amax:a[5],tmin:a[6]||0,tmax:a[7]||0,grp:a[1]==="grp"}});
 var TL=[
  {d:"19 Dec",t:"Press meet and logo launch",p:"The festival is announced to the media.",r:"Sat 19 Dec 2026"},
  {d:"21 Dec",t:"District leaders' meeting",p:"Rules, entries and dates are finalised with every district. Pravasi Center, Zinj · 8 PM.",r:"Mon 21 Dec 2026"},
- {d:"8 Jan",t:"Opening day · Individual stage",p:"Mimicry, Mime, Mono Act and Stand-up Comedy. Pravasi Center, Zinj.",r:"Fri 8 Jan 2027"},
- {d:"9 Jan",t:"Writing competitions",p:"Story, poem and essay in Malayalam and English. Disha Center, Riffa. This day is also the reserve day for the individual stage.",r:"Sat 9 Jan"},
- {d:"22 Jan",t:"Singing night",p:"Mappilappattu, Nadan Pattu, Lalithaganam and Kavithalapanam. Pravasi Center, Zinj.",r:"Fri 22 Jan"},
- {d:"23 Jan",t:"Speech",p:"Speech in Malayalam and English. Pravasi Center, Zinj.",r:"Sat 23 Jan"},
- {d:"5 Feb – 10 Mar",t:"Ramadan break",p:"The festival rests. Rehearse, prepare and bring your best.",r:"Festival pause",cls:"rm"},
- {d:"19 Mar",t:"Group stage and classical dance",p:"Two stages run in parallel at BMC Media City: Oppana, Kolkali, Thiruvathira, Margamkali, Duff Muttu and Drama, and Kuchipudi and Bharatanatyam. Sat 20 Mar is the reserve day.",r:"Fri 19 Mar"},
+ {d:"8 Jan",t:"Opening Friday · Individual stage",p:"Mimicry, Mono Act and Stand-up Comedy. Pravasi Center, Zinj.",r:"Fri 8 Jan 2027"},
+ {d:"15 Jan",t:"Singing Friday",p:"Mappilappattu, Nadan Pattu, Lalithaganam and Kavithalapanam. Pravasi Center, Zinj.",r:"Fri 15 Jan"},
+ {d:"22 Jan",t:"Speech Friday",p:"Speech in Malayalam and English. Pravasi Center, Zinj. Fri 29 Jan is kept as the reserve day.",r:"Fri 22 Jan"},
+ {d:"12 · 19 · 26 Feb",t:"Writing on the Ramadan Fridays",p:"Story on 12 Feb, poem on 19 Feb and essay on 26 Feb, each in Malayalam and English, from 2 PM at Disha Center, Riffa. No stage events in Ramadan.",r:"Ramadan Fridays",cls:"rm"},
+ {d:"12 Mar",t:"Classical dance Friday",p:"Kuchipudi and Bharatanatyam. BMC Media City.",r:"Fri 12 Mar"},
+ {d:"19 Mar",t:"Group stage Friday",p:"Two stages run at the same time at BMC Media City: Oppana, Thiruvathira, Margamkali and Drama on one, Kolkali, Duff Muttu and Mime on the other.",r:"Fri 19 Mar"},
  {d:"26 Mar",t:"Grand Finale · ഗ്രാൻഡ് ഫിനാലെ",p:"Winners perform and the Ever-Rolling Trophy is presented. Indian Club, Bahrain · 6 to 9 PM.",r:"Fri 26 Mar 2027",cls:"fn"}
 ];
 var DIST=[["Thiruvananthapuram","തിരുവനന്തപുരം"],["Kollam","കൊല്ലം"],["Pathanamthitta","പത്തനംതിട്ട"],["Alappuzha","ആലപ്പുഴ"],["Kottayam","കോട്ടയം"],["Idukki","ഇടുക്കി"],["Ernakulam","എറണാകുളം"],["Thrissur","തൃശ്ശൂർ"],["Palakkad","പാലക്കാട്"],["Malappuram","മലപ്പുറം"],["Kozhikode","കോഴിക്കോട്"],["Wayanad","വയനാട്"],["Kannur","കണ്ണൂർ"],["Kasaragod","കാസർഗോഡ്"]];
@@ -99,7 +99,7 @@ function ramp(a,to,ms,stop){var st=a.volume,n=Math.max(1,ms/60),i=0,f=setInterva
 var laDone=false;
 function logoOnce(){if(laDone||muted)return;laDone=true;LA.volume=1;var p=LA.play();if(p&&p.catch)p.catch(function(){laDone=false;arm()})}
 function arm(){var f=function(e){removeEventListener("pointerdown",f,true);removeEventListener("keydown",f,true);if(e&&e.target&&e.target.closest&&e.target.closest("#enter"))return;if(!entered)logoOnce()};addEventListener("pointerdown",f,true);addEventListener("keydown",f,true)}
-function festivalMusic(){if(muted)return;B.muted=false;try{B.volume=0}catch(e){}var p=B.play();if(p&&p.then)p.then(function(){ramp(B,.35,2400)}).catch(function(){var r=function(){removeEventListener("pointerdown",r);if(!muted){B.volume=.35;B.play()}};addEventListener("pointerdown",r)});else ramp(B,.35,2400)}
+function festivalMusic(){if(muted)return;if(!B.paused){ramp(B,.4,1800);return}B.muted=false;try{B.volume=0}catch(e){}var p=B.play();if(p&&p.then)p.then(function(){ramp(B,.35,2400)}).catch(function(){var r=function(){removeEventListener("pointerdown",r);if(!muted){B.volume=.35;B.play()}};addEventListener("pointerdown",r)});else ramp(B,.35,2400)}
 S.onclick=function(){muted=!muted;S.textContent=muted?"🔇":"🔊";S.setAttribute("aria-pressed",muted?"true":"false");if(muted){B.pause();LA.pause()}else if(entered){B.volume=.35;B.play()}};
 
 /* ---------- entry ---------- */
@@ -110,8 +110,8 @@ function openGates(){if(opened)return;opened=true;clearTimeout(wTimer);try{V.pau
  setTimeout(festivalMusic,700);setTimeout(function(){fw.show(7)},RM?0:900);
  setTimeout(function(){g.classList.add("done");document.body.classList.remove("lock");setTimeout(function(){g.style.display="none"},1100)},RM?50:2300)}
 function enter(){if(entered)return;entered=true;try{LA.pause()}catch(e){}laDone=true;ctx();
- B.muted=true;var u=B.play();if(u&&u.then)u.then(function(){B.pause();try{B.currentTime=0}catch(e){}B.muted=false}).catch(function(){B.muted=false});else{B.pause();B.muted=false}
- var r=$("reel");r.classList.add("on");try{V.currentTime=0}catch(e){}V.muted=false;V.volume=1;
+ B.muted=false;try{B.volume=0}catch(e){}if(!muted){var u=B.play();if(u&&u.then)u.then(function(){ramp(B,.3,1800)}).catch(function(){var rr=function(){removeEventListener("pointerdown",rr);if(!muted){B.volume=.3;B.play()}};addEventListener("pointerdown",rr)});else ramp(B,.3,1800)}
+ var r=$("reel");r.classList.add("on");try{V.currentTime=0}catch(e){}V.muted=true;V.volume=0;
  wTimer=setTimeout(openGates,7000);V.onplaying=function(){clearTimeout(wTimer)};V.onended=openGates;V.onerror=openGates;
  var p;try{p=V.play()}catch(e){openGates();return}
  if(p&&p.catch)p.catch(function(){V.muted=true;var q;try{q=V.play()}catch(e){openGates();return}if(q&&q.catch)q.catch(openGates)})}
@@ -119,7 +119,7 @@ $("enter").onclick=enter;$("skip").onclick=openGates;
 
 /* ---------- content ---------- */
 function stalls(){var h="";CATS.forEach(function(c){var ev=EVENTS.filter(function(e){return e.k===c.k}),cl=closed(c.k);
- h+='<article class="stall rv" style="--c1:'+c.c+'"><div class="awn"></div><div class="ph'+(c.art?" art":"")+'" style="background-image:url(assets/'+(c.art?"art/"+c.art:"images/"+c.img)+')"></div><div class="in"><h3>'+c.en+'</h3><div class="m">'+c.ml+'</div><div class="when"><span>📅 <b>'+c.date+'</b></span><span>📍 '+c.venue+'</span><span>⏳ '+(cl?"Registration closed":"Closes "+dlText(c.k))+'</span></div><button class="xb" type="button" aria-expanded="false">'+ev.length+' events</button><div class="evl"><div>';
+ h+='<article class="stall rv m-'+c.k+'" style="--c1:'+c.c+'"><div class="awn"></div><div class="ph'+(c.art?" art":"")+'"><i style="background-image:url(assets/'+(c.art?"art/"+c.art:"images/"+c.img)+')"></i></div><div class="in"><h3>'+c.en+'</h3><div class="m">'+c.ml+'</div><div class="when"><span>📅 <b>'+c.date+'</b></span><span>📍 '+c.venue+'</span><span>⏳ '+(cl?"Registration closed":"Closes "+dlText(c.k))+'</span></div><button class="xb" type="button" aria-expanded="false">'+ev.length+' events</button><div class="evl"><div>';
  ev.forEach(function(e){var rule=e.grp?(e.tmin+"–"+e.tmax+" members"):"solo",age=e.amax<99?e.amin+"–"+e.amax+" yrs":e.amin+"+";h+='<div class="ev"><span class="no">'+e.n+'</span><span class="tx"><b>'+e.en+(e.ml?' · <span class="ml">'+e.ml+'</span>':"")+'</b><small>Age '+age+' · '+rule+'</small></span><button class="go" type="button" data-n="'+e.n+'"'+(cl?" disabled":"")+'>Register</button></div>'});
  h+='</div></div></div></article>'});$("stalls").innerHTML=h;
  $("stalls").onclick=function(ev){var x=ev.target.closest(".xb");if(x){var s=x.closest(".stall"),o=s.classList.toggle("open");x.setAttribute("aria-expanded",o);return}
@@ -140,12 +140,23 @@ var RULES=[
   ["Give your name exactly as it is in your CPR. Wrong or duplicate details may lead to cancellation.","പേര് സി.പി.ആറിൽ ഉള്ളതുപോലെ തന്നെ നൽകണം. തെറ്റായതോ ആവർത്തിച്ചതോ ആയ വിവരങ്ങൾ റദ്ദാക്കലിന് ഇടയാക്കാം."],
   ["@DL@","രജിസ്ട്രേഷൻ അവസാനിക്കുന്ന തീയതികൾ മുകളിൽ നൽകിയിരിക്കുന്നു."],
   ["Fee: BD 1 per person for each individual event, BD 3 per team for each group event. Pay nothing now. Your district announces how to pay.","ഫീസ്: വ്യക്തിഗത ഇനത്തിന് ഒരാൾക്ക് 1 ദിനാർ, സംഘ ഇനത്തിന് ഒരു ടീമിന് 3 ദിനാർ. ഇപ്പോൾ പണമടയ്ക്കേണ്ടതില്ല. എങ്ങനെ അടയ്ക്കണമെന്ന് നിങ്ങളുടെ ജില്ല അറിയിക്കും."]]},
- {t:"Group events",m:"സംഘ ഇനങ്ങൾ",r:[
-  ["@TS@","ടീം അംഗങ്ങളുടെ എണ്ണം ഓരോ ഇനത്തിനും മുകളിൽ കാണിച്ച പരിധിക്കുള്ളിൽ ആയിരിക്കണം."],
-  ["Group stage and classical dance run in parallel on two stages at BMC Media City on Friday 19 March. Saturday 20 March is the reserve day.","ഗ്രൂപ്പ് ഇനങ്ങളും ശാസ്ത്രീയ നൃത്തവും മാർച്ച് 19 വെള്ളിയാഴ്ച ബി.എം.സി മീഡിയ സിറ്റിയിൽ രണ്ട് വേദികളിലായി ഒരേ സമയം നടക്കും. മാർച്ച് 20 ശനി റിസർവ് ദിവസമാണ്."]]},
- {t:"On the day",m:"മത്സര ദിവസം",r:[
-  ["Exact timings are released 3 days before each festival weekend. Be at the venue at least 30 minutes before your slot.","ഓരോ മത്സര വാരാന്ത്യത്തിനും 3 ദിവസം മുമ്പ് സമയക്രമം അറിയിക്കും. നിങ്ങളുടെ സമയത്തിന് 30 മിനിറ്റ് മുമ്പെങ്കിലും വേദിയിൽ എത്തണം."],
-  ["Carry your CPR. It may be checked before you compete.","സി.പി.ആർ കരുതുക. മത്സരത്തിന് മുമ്പ് പരിശോധിച്ചേക്കാം."]]},
+  {t:"Dates",m:"തീയതികൾ",r:[
+   ["All competitions are held on Fridays between 8 January and 26 March 2027. There is no Ramadan break: stage events are in January and March, and writing is held on the Ramadan Fridays from 2 PM.","എല്ലാ മത്സരങ്ങളും 2027 ജനുവരി 8 മുതൽ മാർച്ച് 26 വരെയുള്ള വെള്ളിയാഴ്ചകളിലാണ്. റമദാൻ ഇടവേളയില്ല: വേദി ഇനങ്ങൾ ജനുവരിയിലും മാർച്ചിലും, രചനാ മത്സരങ്ങൾ റമദാനിലെ വെള്ളിയാഴ്ചകളിൽ ഉച്ചയ്ക്ക് 2 മണി മുതലും നടക്കും."]]},
+  {t:"Group events",m:"സംഘ ഇനങ്ങൾ",r:[
+   ["@TS@","ടീം അംഗങ്ങളുടെ എണ്ണം ഓരോ ഇനത്തിനും മുകളിൽ കാണിച്ച പരിധിക്കുള്ളിൽ ആയിരിക്കണം."],
+   ["Classical dance is on Friday 12 March and the group stage on Friday 19 March, both at BMC Media City. The group stage runs on two stages at the same time.","ശാസ്ത്രീയ നൃത്തം മാർച്ച് 12 വെള്ളിയാഴ്ചയും ഗ്രൂപ്പ് ഇനങ്ങൾ മാർച്ച് 19 വെള്ളിയാഴ്ചയും ബി.എം.സി മീഡിയ സിറ്റിയിലാണ്. ഗ്രൂപ്പ് ഇനങ്ങൾ ഒരേ സമയം രണ്ട് വേദികളിലായി നടക്കും."]]},
+  {t:"Time limit and the bell",m:"സമയപരിധിയും ബെല്ലും",r:[
+   ["Every performance has a fixed time limit: 6 minutes for mimicry and stand-up comedy, 7 for mono act, 5 for singing and speech, 8 for classical dance, 10 for group items and 20 for drama. Writing is 60 minutes.","ഓരോ അവതരണത്തിനും നിശ്ചിത സമയപരിധിയുണ്ട്: മിമിക്രിക്കും സ്റ്റാൻഡ്-അപ്പ് കോമഡിക്കും 6 മിനിറ്റ്, മോണോ ആക്ടിന് 7, ഗാനാലാപനത്തിനും പ്രസംഗത്തിനും 5, ശാസ്ത്രീയ നൃത്തത്തിന് 8, സംഘ ഇനങ്ങൾക്ക് 10, നാടകത്തിന് 20 മിനിറ്റ്. രചനാ മത്സരങ്ങൾക്ക് 60 മിനിറ്റ്."],
+   ["When the time is up the timekeeper rings the bell, and the performance is stopped at the bell.","സമയം കഴിഞ്ഞാൽ ടൈംകീപ്പർ ബെൽ മുഴക്കും. ബെൽ മുഴങ്ങിയാൽ അവതരണം അവിടെ നിർത്തണം."],
+   ["The clock starts with your first word, note, beat or movement. Entry and set-up are not counted. Drama gets 5 extra minutes for set-up.","ആദ്യത്തെ വാക്ക്, സ്വരം, താളം അല്ലെങ്കിൽ ചലനം മുതലാണ് സമയം കണക്കാക്കുന്നത്. വേദിയിൽ കയറുന്നതും ഒരുക്കങ്ങളും കണക്കിൽപ്പെടില്ല. നാടകത്തിന് ഒരുക്കത്തിനായി 5 മിനിറ്റ് അധികം ലഭിക്കും."],
+   ["Each Friday runs strictly to the time table. If a participant or team is not ready when called, the next item goes ahead.","ഓരോ വെള്ളിയാഴ്ചയും സമയക്രമം കർശനമായി പാലിക്കും. വിളിക്കുമ്പോൾ മത്സരാർഥിയോ ടീമോ തയ്യാറല്ലെങ്കിൽ അടുത്ത ഇനം തുടങ്ങും."]]},
+  {t:"Writing competitions",m:"രചനാ മത്സരങ്ങൾ",r:[
+   ["Each writing paper is 60 minutes and the topic is given on the spot. At the bell, pens down; papers are collected at once.","ഓരോ രചനാ മത്സരത്തിനും 60 മിനിറ്റാണ്. വിഷയം അപ്പോൾ തന്നെ നൽകും. ബെൽ മുഴങ്ങിയാൽ എഴുത്ത് നിർത്തണം; പേപ്പറുകൾ ഉടൻ ശേഖരിക്കും."],
+   ["Mobile phones are not allowed in the writing hall. Volunteers hold your phone at the door and give it back after the session.","രചനാ മത്സര ഹാളിൽ മൊബൈൽ ഫോൺ അനുവദിക്കില്ല. വാതിൽക്കൽ വളണ്ടിയർമാർ ഫോൺ വാങ്ങി സൂക്ഷിക്കുകയും മത്സരം കഴിഞ്ഞ് തിരികെ നൽകുകയും ചെയ്യും."],
+   ["Writing is on the Ramadan Fridays, 12, 19 and 26 February, from 2 PM, and ends before iftar.","രചനാ മത്സരങ്ങൾ റമദാനിലെ വെള്ളിയാഴ്ചകളായ ഫെബ്രുവരി 12, 19, 26 തീയതികളിൽ ഉച്ചയ്ക്ക് 2 മണി മുതലാണ്; നോമ്പുതുറയ്ക്ക് മുമ്പ് അവസാനിക്കും."]]},
+  {t:"On the day",m:"മത്സര ദിവസം",r:[
+   ["Exact timings are released 3 days before each festival Friday. Be at the venue 1 hour before your slot (30 minutes for writing).","ഓരോ മത്സര വെള്ളിയാഴ്ചയ്ക്കും 3 ദിവസം മുമ്പ് സമയക്രമം അറിയിക്കും. നിങ്ങളുടെ സമയത്തിന് 1 മണിക്കൂർ മുമ്പ് വേദിയിൽ എത്തണം (രചനാ മത്സരങ്ങൾക്ക് 30 മിനിറ്റ്)."],
+   ["Carry your CPR. It may be checked before you compete.","സി.പി.ആർ കരുതുക. മത്സരത്തിന് മുമ്പ് പരിശോധിച്ചേക്കാം."]]},
  {t:"Judging and prizes",m:"വിധിനിർണയവും സമ്മാനങ്ങളും",r:[
   ["The judges' decision is final.","വിധികർത്താക്കളുടെ തീരുമാനം അന്തിമമാണ്."],
   ["First and second prizes are given in every competition. The district with the most points lifts the Ever-Rolling Trophy at the Grand Finale on 26 March 2027.","എല്ലാ ഇനങ്ങളിലും ഒന്നും രണ്ടും സമ്മാനങ്ങൾ നൽകും. ഏറ്റവും കൂടുതൽ പോയിന്റ് നേടുന്ന ജില്ല 2027 മാർച്ച് 26-ലെ ഗ്രാൻഡ് ഫിനാലെയിൽ ഏവർ റോളിങ് ട്രോഫി ഏറ്റുവാങ്ങും."],
@@ -286,6 +297,6 @@ function live(){if(!CONFIG.SHEET_URL)return;fetch(CONFIG.SHEET_URL+(CONFIG.SHEET
 
 /* ---------- init ---------- */
 stars();lights();palms();pook();kuda();lanterns();ticker();parade();stalls();route();rules();fw.init();cd();setInterval(cd,1000);observers();live();logoOnce();
-addEventListener("load",function(){setTimeout(function(){try{V.preload="auto";V.load()}catch(e){}},1500)});
+addEventListener("load",function(){setTimeout(function(){if(!entered){try{V.preload="auto";V.load()}catch(e){}}},1500)});
 document.addEventListener("visibilitychange",function(){if(document.hidden){B.pause()}else if(entered&&opened&&!muted){B.play().catch(function(){})}});
 })();
