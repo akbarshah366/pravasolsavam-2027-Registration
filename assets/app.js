@@ -206,6 +206,7 @@ $("r_dob").addEventListener("input",function(){var a=age();$("gbox").hidden=!(a>
 $("n1").onclick=function(){var ok=true,nm=$("r_name").value.trim();setErr("name",nm.length<2?"Please enter your full name as in CPR":"");if(nm.length<2)ok=false;
  var cp=/^\d{9}$/.test($("r_cpr").value.trim());setErr("cpr",cp?"":"CPR number is 9 digits");if(!cp)ok=false;
  var a=age(),vd=a>=0&&a<=95;setErr("dob",vd?(a<15?"Participants must be 15 or older on 25 Dec 2026":""):"Enter your date of birth");if(!vd||a<15)ok=false;
+ setErr("gender",$("r_gender").value?"":"Please select male or female");if(!$("r_gender").value)ok=false;
  var vp=validPh($("r_phone").value);setErr("phone",vp?"":"Enter a valid mobile number");if(!vp)ok=false;
  setErr("district",$("r_dist").value?"":"Choose your district");if(!$("r_dist").value)ok=false;
  setErr("a15",$("r_15").checked?"":"Please confirm your age");if(!$("r_15").checked)ok=false;
@@ -235,11 +236,11 @@ function fee(){var f=0;Object.keys(sel).forEach(function(n){f+=byN(+n).grp?3:1})
 function review(){var ns=Object.keys(sel).map(Number).sort(function(a,b){return a-b}),h="";
  h+="<div><span>Name</span><b>"+esc($("r_name").value.trim())+"</b></div><div><span>District</span><b>"+esc($("r_dist").value)+"</b></div>";
  if($("r_org").value.trim())h+="<div><span>Organisation</span><b>"+esc($("r_org").value.trim())+"</b></div>";
- h+="<div><span>Mobile</span><b>+"+esc(normPh($("r_phone").value))+"</b></div><div><span>Date of birth</span><b>"+esc($("r_dob").value)+"</b></div>";
+ h+="<div><span>Mobile</span><b>+"+esc(normPh($("r_phone").value))+"</b></div><div><span>Date of birth</span><b>"+esc($("r_dob").value)+"</b></div><div><span>Gender</span><b>"+esc($("r_gender").value)+"</b></div>";
  ns.forEach(function(n){var e=byN(n);h+="<div><span>"+(e.grp?"Group":"Event")+" "+n+"</span><b>"+esc(e.en)+(e.grp?" · "+esc(teams[n].name):"")+"</b></div>"});
  $("sum").innerHTML=h;$("tot").textContent="BD "+fee();$("e3").textContent=""}
 function payload(){var ns=Object.keys(sel).map(Number).sort(function(a,b){return a-b});
- return{v:1,name:$("r_name").value.trim(),cpr:$("r_cpr").value.trim(),dob:$("r_dob").value,phone:normPh($("r_phone").value),age:age(),district:$("r_dist").value,org:$("r_org").value.trim(),guardian:age()<18?normPh($("r_g").value):"",fee:fee(),
+ return{v:1,name:$("r_name").value.trim(),cpr:$("r_cpr").value.trim(),dob:$("r_dob").value,gender:$("r_gender").value,phone:normPh($("r_phone").value),age:age(),district:$("r_dist").value,org:$("r_org").value.trim(),guardian:age()<18?normPh($("r_g").value):"",fee:fee(),
   events:ns.map(function(n){var e=byN(n);return{n:n,name:e.en,cat:e.k,team:e.grp?{name:teams[n].name.trim(),members:members(n)}:null}}),ua:navigator.userAgent.slice(0,120),ts:new Date().toISOString()}}
 function waText(p,id){var l=["Pravasolsavam 2027 registration"+(id?" ("+id+")":""),"Name: "+p.name,"District: "+p.district,"WhatsApp: +"+p.phone,"Age on 25 Dec 2026: "+p.age,"(CPR number will be sent separately to the organiser)"];if(p.org)l.push("Organisation: "+p.org);if(p.guardian)l.push("Guardian: +"+p.guardian);
  p.events.forEach(function(e){l.push("• "+e.n+". "+e.name+(e.team?" – team "+e.team.name+" ("+e.team.members.length+"): "+e.team.members.join(", "):""))});l.push("Fee: BD "+p.fee);return l.join("\n")}
